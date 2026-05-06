@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Movie Database</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <h1>Movie Database</h1>
+
+  <!-- Sökform -->
+  <form id="searchForm">
+
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Sök film eller person"
+    >
+
+    <button type="submit">
+      Sök
+    </button>
+
+  </form>
+
+  <!-- Knappar -->
+  <div class="buttons">
+
+    <button onclick="showPopular()">
+      Populära filmer
+    </button>
+
+    <button onclick="showTopRated()">
+      Top Rated
+    </button>
+
+    <button onclick="sortMovies('az')">
+      Sortera A-Z
+    </button>
+
+    <button onclick="sortMovies('rating')">
+      Sortera efter rating
+    </button>
+
+  </div>
+
+  <!-- Resultat -->
+  <div id="movies-container"></div>
+
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
